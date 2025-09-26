@@ -10,6 +10,7 @@ res.send('Hello from Task 4 DevOps Project!');
 
 
 // Health endpoint - useful for readiness/liveness checks
+// new features with health endpoint
 app.get('/health', (req, res) => {
 res.json({ status: 'ok', timestamp: new Date().toISOString() });
 });
